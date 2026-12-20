@@ -5,4 +5,5 @@ db.sqlite3
 .env
 .idea/
 media/
-staticfiles/attachments/
+staticfiles/
+attachments/
