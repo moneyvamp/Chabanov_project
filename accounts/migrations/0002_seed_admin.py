@@ -18,7 +18,7 @@ def seed_admin(apps, schema_editor):
             "active": True,
             "is_staff": True,
             "is_superuser": True,
-            "password": make_password(os.environ.get("ADMIN_PASSWORD", "admin")),
+            "password": make_password(os.environ["ADMIN_PASSWORD"]),
         },
     )
 
