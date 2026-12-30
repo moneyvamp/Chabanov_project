@@ -29,7 +29,7 @@ python manage.py runserver
  - Админка: http://localhost:8000/admin/
  - Администратор создается миграцией `accounts.0002_seed_admin` (логин и пароль находятся в .env); своего суперпользователя можно добавить через `python manage.py createsuperuser`.
 
-##Переменные окружения
+## Переменные окружения
 
 Задаются в файле .env (в репозиторий не попадает, см. .env.example):
 
