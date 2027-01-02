@@ -80,6 +80,7 @@ class OAuthClient(models.Model):
         ("public", "Public"),
     )
 
+    # token endpoint autр metod
     TEAU_CHOICES = (
         ("client_secret_post", "Client Secret Post"),
         ("none", "None"),
@@ -136,6 +137,7 @@ class SigningKey(models.Model):
     created_at = models.DateTimeField(auto_now_add=True)
     deactivated_at = models.DateTimeField(null=True, blank=True)
 
+    # правило бд. активным может быть только один ключ подписи одновременно
     class Meta:
         constraints = [
             models.UniqueConstraint(fields=["is_active"], condition=Q(is_active=True), name="one_active_signing_key",)
