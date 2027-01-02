@@ -51,9 +51,10 @@ python manage.py runserver
 - [x] Модели: User (AUT-02), OAuthClient (AUT-01), SigningKey (AUT-03), RefreshSession (AUT-04)
 - [x] Ограничения целостности на уровне БД (CheckConstraint, частичный UniqueConstraint)
 - [x] Миграции, админка, сид-миграция администратора
-- [ ] Метаданные сервера авторизации: `/.well-known/oauth-authorization-server` (AUT-06) — в работе
-- [ ] JWKS: `/oauth2/jwks` (AUT-07) — в работе
-- [ ] Генерация и ротация ключей подписи (AUT-03.1)
+- [x] Метаданные сервера авторизации: `/.well-known/oauth-authorization-server` (AUT-06)
+- [x] JWKS: `/oauth2/jwks` (AUT-07)
+- [x] Генерация и ротация ключей подписи (команда `generate_signing_key`)
+- [ ] Получение активного ключа подписи (AUT-03.1) — в работе
 - [ ] Управление клиентами: создание, список, чтение, изменение, перевыпуск секрета (AUT-08…12)
 - [ ] Хранилище состояний (Redis) и данные для процесса входа (AUT-05)
 - [ ] Выдача токенов: `/oauth2/token` — общая часть и ветки authorization_code, refresh_token, token-exchange, device_code (AUT-27…31)
